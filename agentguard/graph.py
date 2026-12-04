@@ -68,3 +68,5 @@ if __name__ == "__main__":  #if __name__ == "__main__": is a Python condition th
     print("Total tokens used:", result["total_tokens"])
     print("Attempts:", result["attempts"])
     print("Findings:", result["findings"])
+
+    # http://127.0.0.1:8000/docs
